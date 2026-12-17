@@ -1,0 +1,4 @@
+interface:
+  display_name: "锚点式提问法"
+  short_description: "从零散线索追问到能独立判断，或把想法变成可执行的方案"
+  default_prompt: "用 $best-prompt 帮我把眼前的问题问准，再按我的目标往下做。"
