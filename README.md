@@ -16,7 +16,7 @@
 >
 > **大肥鱼**　那你先别关掉对话。下一问，就藏在这一窝里。
 
-**Best Prompt** 是《大语言模型驾驶手册》第 02 课「锚点提问法」（即将上线）的配套 Skill。你说出眼前的现象和想做到的事，AI 帮你找到行话、拆出子问题，再把刚学的知识用回最初的问题。最后，换个例子试试自己能不能独立判断。
+**Best Prompt** 是《大语言模型驾驶手册》[第 02 课「锚点提问法」](https://agi-master.cloud/llm-handbook-02.html)的配套 Skill。你说出眼前的现象和想做到的事，AI 帮你找到行话、拆出子问题，再把刚学的知识用回最初的问题。最后，换个例子试试自己能不能独立判断。
 
 ```text
 $best-prompt 我看动画时发现风车明明往前转，导出来却像在倒转。
@@ -583,9 +583,9 @@ $best-prompt 我每周要合并三张活动报名表，找出可能重复报名�
 
 [核心指令](best-prompt/SKILL.md) · [怎样组合锚点和分层追问](best-prompt/references/anchors.md) · [选型与验收](best-prompt/references/build.md) · [接续与返修](best-prompt/references/return.md) · [自选记忆](best-prompt/references/habits.md)
 
-想从大模型如何生成回答开始，可以先看 [《大语言模型驾驶手册》第 01 课](https://agi-master.cloud/llm-handbook-01.html)。这一页讲的问法，网页版是第 02 课「锚点提问法」（即将上线），图里的场景都能点、能拖，还有一张配锚台可以直接练。更多教程见 [AI 使用指南](https://agi-master.cloud/)。
+想从大模型如何生成回答开始，可以先看 [《大语言模型驾驶手册》第 01 课](https://agi-master.cloud/llm-handbook-01.html)。这一页讲的问法，网页版是[第 02 课「锚点提问法」](https://agi-master.cloud/llm-handbook-02.html)，图里的场景都能点、能拖，还有一张配锚台可以直接练。更多教程见 [AI 使用指南](https://agi-master.cloud/)。
 
-配套动画是《说清楚再挂》第一集《一句话》（即将发布）。四个人拿 AI 写贺卡比赛，把这套问法从头用了一遍。
+配套动画是[《说清楚再挂》第一集《一句话》](https://www.bilibili.com/video/BV1zaUSz5Ekj/)。四个人拿 AI 写贺卡比赛，把这套问法从头用了一遍。
 
 <p align="center">
   <img src="images/anime-stills.jpg" width="100%" alt="动画《说清楚再挂》第一集的四个画面">
